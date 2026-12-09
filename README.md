@@ -1,10 +1,10 @@
-# SHANTO
+# ROYAL
 
 Free Fire TCP Guild Bot & Rank System web application.
 
-**Brand:** SHANTO  
+**Brand:** ROYAL  
 **Theme:** Black background + Red accents + White text  
-**Features:** Guest account generator (SHANTO prefix), live console, dashboard, admin panel.
+**Features:** Guest account generator (ROYAL prefix), live console, dashboard, admin panel.
 
 ## Configuration
 
@@ -14,5 +14,5 @@ Set environment variables: `API_SECRET_KEY`, `CLIENT_SECRET`, `ADMIN_PASSWORD`.
 
 Install dependencies from `requirements.txt`, then use `Procfile`, `Dockerfile`, or `railway.json`.
 
-Logo: `/assets/shanto_logo.png` (YouTube channel avatar of SHANTO 2.0)
-# SHANTO100K-GLORY
+Logo: `/assets/royal_logo.png` (YouTube channel avatar of ROYAL_DEV)
+# ROYAL-GLORY

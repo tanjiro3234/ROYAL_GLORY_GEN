@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>SHANTO — Panel</title>
+<title>ROYAL — Panel</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
@@ -210,7 +210,7 @@ body{padding-bottom:90px}
 .copy-small{width:24px;height:24px;border-radius:6px;background:#111;border:1px solid var(--line2);color:#888;font-size:10px;cursor:pointer;margin-left:auto}
 .copy-small:hover{color:var(--gold)}
 
-/* Refined SHANTO palette */
+/* Refined ROYAL palette */
 .buy-banner,.notice{background:linear-gradient(135deg,rgba(24,57,73,.88),rgba(14,35,52,.9));border-color:rgba(255,30,60,.22);color:#c5d8e9}
 .bb-ic,.card-ic{background:rgba(255,30,60,.12)}
 .field input,.field select,.cost-line,.nav,.modal,.tx-row,.squad-bot,.avatar-menu{background-color:#0b1928;border-color:var(--line2);color:var(--text)}
@@ -632,10 +632,10 @@ button.gc-pill-btn.emerald:hover{background:rgba(52,211,153,.2)!important;border
 button.gc-pill-btn.del-ic{padding:0!important;width:36px!important;color:#fca5a5!important;border-color:rgba(248,113,113,.25)!important;background:rgba(248,113,113,.08)!important}
 button.gc-pill-btn.del-ic:hover{background:rgba(248,113,113,.2)!important;border-color:rgba(248,113,113,.5)!important;color:#fecaca!important}
 /* Custom Frosted-Glass Web Confirm Popup */
-.SHANTO-pop-bg{position:fixed;inset:0;z-index:9500;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,7,6,.68);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-.SHANTO-pop-bg.active{display:flex;animation:popFade .18s ease}
+.ROYAL-pop-bg{position:fixed;inset:0;z-index:9500;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,7,6,.68);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.ROYAL-pop-bg.active{display:flex;animation:popFade .18s ease}
 @keyframes popFade{from{opacity:0}to{opacity:1}}
-.SHANTO-pop-card{
+.ROYAL-pop-card{
   width:min(390px,100%);padding:22px 20px 18px;border-radius:18px;position:relative;overflow:hidden;
   background:linear-gradient(155deg, rgba(36,38,32,.9), rgba(14,15,12,.96));
   -webkit-backdrop-filter:blur(28px) saturate(150%);backdrop-filter:blur(28px) saturate(150%);
@@ -643,22 +643,22 @@ button.gc-pill-btn.del-ic:hover{background:rgba(248,113,113,.2)!important;border
   box-shadow:0 32px 90px rgba(0,0,0,.68), inset 0 1px 0 rgba(255,255,255,.16);
   animation:popScale .22s cubic-bezier(.2,.9,.2,1);
 }
-.SHANTO-pop-card:before{content:"";position:absolute;left:18px;right:18px;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,30,60,.5),transparent)}
-.SHANTO-pop-card.danger:before{background:linear-gradient(90deg,transparent,rgba(248,113,113,.65),transparent)}
+.ROYAL-pop-card:before{content:"";position:absolute;left:18px;right:18px;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,30,60,.5),transparent)}
+.ROYAL-pop-card.danger:before{background:linear-gradient(90deg,transparent,rgba(248,113,113,.65),transparent)}
 @keyframes popScale{from{opacity:0;transform:scale(.94) translateY(10px)}to{opacity:1;transform:none}}
-.SHANTO-pop-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
-.SHANTO-pop-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:16px;flex-shrink:0;background:rgba(255,30,60,.14);border:1px solid rgba(255,30,60,.3);color:#ecd084}
-.SHANTO-pop-ic.danger{background:rgba(248,113,113,.14);border-color:rgba(248,113,113,.35);color:#f87171}
-.SHANTO-pop-ey{font-size:9.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#858b7f}
-.SHANTO-pop-tt{font-size:15.5px;font-weight:800;color:#fffbf4;margin-top:2px}
-.SHANTO-pop-meta{display:none;margin-bottom:10px;padding:6px 10px;border-radius:9px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font:600 10.5px JetBrains Mono,monospace;color:#d6d2c7}
-.SHANTO-pop-meta.show{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.SHANTO-pop-msg{font-size:12.5px;line-height:1.55;color:#b8bdb2;margin-bottom:18px}
-.SHANTO-pop-acts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-button.SHANTO-pop-btn{height:39px!important;min-height:39px!important;border-radius:10px!important;font-size:12px!important;font-weight:750!important;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:none!important}
-button.SHANTO-pop-btn.cancel{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;color:#d5d1c6!important}
-button.SHANTO-pop-btn.ok{background:linear-gradient(135deg,#ebd086,#cba040)!important;border:0!important;color:#14120b!important}
-button.SHANTO-pop-btn.ok.danger{background:linear-gradient(135deg,#ef4444,#b91c1c)!important;color:#fff!important}
+.ROYAL-pop-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.ROYAL-pop-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:16px;flex-shrink:0;background:rgba(255,30,60,.14);border:1px solid rgba(255,30,60,.3);color:#ecd084}
+.ROYAL-pop-ic.danger{background:rgba(248,113,113,.14);border-color:rgba(248,113,113,.35);color:#f87171}
+.ROYAL-pop-ey{font-size:9.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#858b7f}
+.ROYAL-pop-tt{font-size:15.5px;font-weight:800;color:#fffbf4;margin-top:2px}
+.ROYAL-pop-meta{display:none;margin-bottom:10px;padding:6px 10px;border-radius:9px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font:600 10.5px JetBrains Mono,monospace;color:#d6d2c7}
+.ROYAL-pop-meta.show{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ROYAL-pop-msg{font-size:12.5px;line-height:1.55;color:#b8bdb2;margin-bottom:18px}
+.ROYAL-pop-acts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+button.ROYAL-pop-btn{height:39px!important;min-height:39px!important;border-radius:10px!important;font-size:12px!important;font-weight:750!important;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:none!important}
+button.ROYAL-pop-btn.cancel{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;color:#d5d1c6!important}
+button.ROYAL-pop-btn.ok{background:linear-gradient(135deg,#ebd086,#cba040)!important;border:0!important;color:#14120b!important}
+button.ROYAL-pop-btn.ok.danger{background:linear-gradient(135deg,#ef4444,#b91c1c)!important;color:#fff!important}
 .dtl-kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
 .dtl-kpi{padding:10px 12px;border-radius:11px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08)}
 .dtl-kpi .k{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.75px;color:#858b7f}
@@ -693,17 +693,17 @@ button.dtl-btn.accent{background:rgba(255,30,60,.12)!important;border-color:rgba
 @media(max-width:768px){
   html,body{background-attachment:scroll!important;background-size:auto!important;animation:none!important;overscroll-behavior-y:contain}
   body{touch-action:pan-y;-webkit-overflow-scrolling:touch}
-  button,input[type="button"],input[type="submit"],.topbar,.nav,.card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.squad-toolbar,.buy-banner,.modal,.notice-modal,.launch-modal-box,.gc-bot-tile,.SHANTO-pop-card,.SHANTO-pop-bg,.modal-bg,.notice-modal-bg,.premium-load,.avatar-menu,.toast{
+  button,input[type="button"],input[type="submit"],.topbar,.nav,.card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.squad-toolbar,.buy-banner,.modal,.notice-modal,.launch-modal-box,.gc-bot-tile,.ROYAL-pop-card,.ROYAL-pop-bg,.modal-bg,.notice-modal-bg,.premium-load,.avatar-menu,.toast{
     -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
   }
   .pro-badge,.pro-badge:after,.pro-mark,.map-dash-path,.gc-running .d,.tb-pill .dot,.lm-st.active .lm-st-ic:after{animation:none!important}
   .map-svg circle{display:none}
   .topbar,.nav{background:rgba(13,14,11,.96)!important}
-  .card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.modal,.SHANTO-pop-card,.buy-banner,.notice-modal,.launch-modal-box{
+  .card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.modal,.ROYAL-pop-card,.buy-banner,.notice-modal,.launch-modal-box{
     background:linear-gradient(165deg,#171814,#0f100d)!important;
     box-shadow:0 4px 14px rgba(0,0,0,.32)!important;
   }
-  .SHANTO-pop-bg,.modal-bg,.notice-modal-bg,.premium-load{background:rgba(6,7,6,.86)!important}
+  .ROYAL-pop-bg,.modal-bg,.notice-modal-bg,.premium-load{background:rgba(6,7,6,.86)!important}
   .guild-card,.card,.clan-hero,.clan-map-wrap,.glory-chart-card{contain:layout style}
   *{transition-duration:.1s!important}
 }
@@ -714,8 +714,8 @@ button.dtl-btn.accent{background:rgba(255,30,60,.12)!important;border-color:rgba
 <!-- Topbar -->
 <div class="topbar">
     <div class="tb-left">
-        <div class="tb-logo"><img src="/assets/shanto_logo.png" alt="SHANTO" style="width:100%;height:100%;object-fit:cover;border-radius:10px"></div>
-        <div class="tb-brand">FIRE<span> SHANTO</span></div>
+        <div class="tb-logo"><img src="/assets/royal_logo.png" alt="ROYAL" style="width:100%;height:100%;object-fit:cover;border-radius:10px"></div>
+        <div class="tb-brand">FIRE<span> ROYAL</span></div>
         <div class="tb-pill pro-badge" aria-label="PRO badge"><i class="fa-solid fa-crown pro-mark" aria-hidden="true"></i><span>PRO</span></div>
     </div>
     <div class="tb-right">
@@ -822,7 +822,7 @@ button.dtl-btn.accent{background:rgba(255,30,60,.12)!important;border-color:rgba
             <div class="card-head"><div class="card-ic"><i class="fa-solid fa-ticket"></i></div>
                 <div class="card-title">Redeem Coupon</div></div>
             <div class="field" style="margin-bottom:12px"><label>Coupon Code</label>
-                <input id="coupon-input" type="text" placeholder="SHANTO-XXXXXXXX" style="text-transform:uppercase"></div>
+                <input id="coupon-input" type="text" placeholder="ROYAL-XXXXXXXX" style="text-transform:uppercase"></div>
             <button class="launch-btn" onclick="redeemCoupon()" style="background:linear-gradient(90deg,#ca8a04,#eab308);color:#000">
                 <i class="fa-solid fa-check"></i> Redeem Code</button>
             <div id="redeem-msg" class="msg"></div>
@@ -908,20 +908,20 @@ button.dtl-btn.accent{background:rgba(255,30,60,.12)!important;border-color:rgba
     </div>
 </div>
 
-<div class="SHANTO-pop-bg" id="SHANTO-confirm-bg" role="dialog" aria-modal="true">
-    <div class="SHANTO-pop-card" id="SHANTO-pop-card">
-        <div class="SHANTO-pop-head">
-            <div class="SHANTO-pop-ic" id="SHANTO-pop-ic"><i class="fa-solid fa-triangle-exclamation"></i></div>
+<div class="ROYAL-pop-bg" id="ROYAL-confirm-bg" role="dialog" aria-modal="true">
+    <div class="ROYAL-pop-card" id="ROYAL-pop-card">
+        <div class="ROYAL-pop-head">
+            <div class="ROYAL-pop-ic" id="ROYAL-pop-ic"><i class="fa-solid fa-triangle-exclamation"></i></div>
             <div>
-                <div class="SHANTO-pop-ey" id="SHANTO-pop-ey">Confirm Action</div>
-                <div class="SHANTO-pop-tt" id="SHANTO-pop-tt">Are you sure?</div>
+                <div class="ROYAL-pop-ey" id="ROYAL-pop-ey">Confirm Action</div>
+                <div class="ROYAL-pop-tt" id="ROYAL-pop-tt">Are you sure?</div>
             </div>
         </div>
-        <div class="SHANTO-pop-meta" id="SHANTO-pop-meta"></div>
-        <div class="SHANTO-pop-msg" id="SHANTO-pop-msg"></div>
-        <div class="SHANTO-pop-acts">
-            <button type="button" class="SHANTO-pop-btn cancel" id="SHANTO-pop-cancel">Cancel</button>
-            <button type="button" class="SHANTO-pop-btn ok" id="SHANTO-pop-ok">Confirm</button>
+        <div class="ROYAL-pop-meta" id="ROYAL-pop-meta"></div>
+        <div class="ROYAL-pop-msg" id="ROYAL-pop-msg"></div>
+        <div class="ROYAL-pop-acts">
+            <button type="button" class="ROYAL-pop-btn cancel" id="ROYAL-pop-cancel">Cancel</button>
+            <button type="button" class="ROYAL-pop-btn ok" id="ROYAL-pop-ok">Confirm</button>
         </div>
     </div>
 </div>
@@ -1388,7 +1388,7 @@ function renderClanBundleParts(cid, clanTeams, accs, logs, statsData){
     const clanName = cInfo.clan_name || first.clan_name || ("Guild " + cid);
     const region = String(cInfo.region || first.region || "BD").toUpperCase();
     const lv = Number(cInfo.level || 1);
-    const slogan = cInfo.slogan || "SHANTO Automated Glory Squad";
+    const slogan = cInfo.slogan || "ROYAL Automated Glory Squad";
     const membersNum = Number(cInfo.member_count || 0);
     const capacity = Number(cInfo.capacity || 55);
     const captainUid = cInfo.captain_uid ? String(cInfo.captain_uid) : "—";
@@ -1738,41 +1738,41 @@ async function resetClanBaseline(clanId, region){
     }catch(e){ toast("Network error", "error"); }
 }
 
-let _SHANTOConfirmResolve = null;
+let _ROYALConfirmResolve = null;
 function _closeUiConfirm(val){
-    const bg = document.getElementById("SHANTO-confirm-bg");
+    const bg = document.getElementById("ROYAL-confirm-bg");
     if(bg) bg.classList.remove("active");
-    if(_SHANTOConfirmResolve){ const fn = _SHANTOConfirmResolve; _SHANTOConfirmResolve = null; fn(Boolean(val)); }
+    if(_ROYALConfirmResolve){ const fn = _ROYALConfirmResolve; _ROYALConfirmResolve = null; fn(Boolean(val)); }
 }
 function uiConfirm(opts){
     const o = typeof opts === "string" ? { message: opts } : (opts || {});
-    const bg = document.getElementById("SHANTO-confirm-bg");
+    const bg = document.getElementById("ROYAL-confirm-bg");
     if(!bg) return Promise.resolve(false);
-    document.getElementById("SHANTO-pop-ey").innerText = o.eyebrow || "Confirm Action";
-    document.getElementById("SHANTO-pop-tt").innerText = o.title || "Are you sure?";
-    document.getElementById("SHANTO-pop-msg").innerText = o.message || "";
-    const card = document.getElementById("SHANTO-pop-card");
-    const metaEl = document.getElementById("SHANTO-pop-meta");
-    const ic = document.getElementById("SHANTO-pop-ic");
-    const okBtn = document.getElementById("SHANTO-pop-ok");
-    const cancelBtn = document.getElementById("SHANTO-pop-cancel");
-    if(card) card.className = "SHANTO-pop-card" + (o.danger ? " danger" : "");
+    document.getElementById("ROYAL-pop-ey").innerText = o.eyebrow || "Confirm Action";
+    document.getElementById("ROYAL-pop-tt").innerText = o.title || "Are you sure?";
+    document.getElementById("ROYAL-pop-msg").innerText = o.message || "";
+    const card = document.getElementById("ROYAL-pop-card");
+    const metaEl = document.getElementById("ROYAL-pop-meta");
+    const ic = document.getElementById("ROYAL-pop-ic");
+    const okBtn = document.getElementById("ROYAL-pop-ok");
+    const cancelBtn = document.getElementById("ROYAL-pop-cancel");
+    if(card) card.className = "ROYAL-pop-card" + (o.danger ? " danger" : "");
     if(metaEl){
         if(o.meta){ metaEl.innerHTML = `<span>${esc(o.meta)}</span><span>${esc(o.metaRight || "")}</span>`; metaEl.classList.add("show"); }
         else { metaEl.innerHTML = ""; metaEl.classList.remove("show"); }
     }
-    ic.className = "SHANTO-pop-ic" + (o.danger ? " danger" : "");
+    ic.className = "ROYAL-pop-ic" + (o.danger ? " danger" : "");
     ic.innerHTML = `<i class="fa-solid ${o.icon || (o.danger ? "fa-trash-can" : "fa-rotate")}"></i>`;
-    okBtn.className = "SHANTO-pop-btn ok" + (o.danger ? " danger" : "");
+    okBtn.className = "ROYAL-pop-btn ok" + (o.danger ? " danger" : "");
     okBtn.innerText = o.confirmText || "Confirm";
     cancelBtn.innerText = o.cancelText || "Cancel";
     bg.classList.add("active");
-    return new Promise(res => { _SHANTOConfirmResolve = res; });
+    return new Promise(res => { _ROYALConfirmResolve = res; });
 }
 (function(){
-    const bg = document.getElementById("SHANTO-confirm-bg");
-    const okBtn = document.getElementById("SHANTO-pop-ok");
-    const cancelBtn = document.getElementById("SHANTO-pop-cancel");
+    const bg = document.getElementById("ROYAL-confirm-bg");
+    const okBtn = document.getElementById("ROYAL-pop-ok");
+    const cancelBtn = document.getElementById("ROYAL-pop-cancel");
     if(okBtn) okBtn.onclick = () => _closeUiConfirm(true);
     if(cancelBtn) cancelBtn.onclick = () => _closeUiConfirm(false);
     if(bg) bg.addEventListener("click", e => { if(e.target === bg) _closeUiConfirm(false); });
@@ -1971,7 +1971,7 @@ async function copySquadValue(button){
 
 function downloadSquadInfo(){
     if(!currentSquadExport||!currentSquadExport.bots.length){toast("No squad data to download","error");return;}
-    const lines=["SHANTO — SQUAD INFO","Guild ID: "+currentSquadExport.clanId,"",...currentSquadExport.bots.flatMap((bot,index)=>[
+    const lines=["ROYAL — SQUAD INFO","Guild ID: "+currentSquadExport.clanId,"",...currentSquadExport.bots.flatMap((bot,index)=>[
         "BOT "+(index+1),
         "Name: "+bot.nickname,
         "Level: "+bot.level,
@@ -1985,7 +1985,7 @@ function downloadSquadInfo(){
     const blob=new Blob([String.fromCharCode(65279)+lines.join(String.fromCharCode(13,10))],{type:"text/plain;charset=utf-8"});
     const url=URL.createObjectURL(blob),link=document.createElement("a");
     const safeId=currentSquadExport.clanId.replace(/[^a-z0-9_-]/gi,"_");
-    link.href=url;link.download="SHANTO-GLORY-Squad-"+(safeId||"info")+".txt";link.style.display="none";
+    link.href=url;link.download="ROYAL-GLORY-Squad-"+(safeId||"info")+".txt";link.style.display="none";
     document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1200);
     toast("Squad info file downloaded","success");
 }
@@ -2257,7 +2257,7 @@ window.addEventListener("scroll", () => { if(window.innerWidth <= 768) _touchScr
 setInterval(()=>{
     if(document.visibilityState !== "visible") return;
     if(Date.now() < _touchScrollUntil) return;
-    if(window.innerWidth <= 768 && document.querySelector(".modal-bg.active,.SHANTO-pop-bg.active,.notice-modal-bg.active")) return;
+    if(window.innerWidth <= 768 && document.querySelector(".modal-bg.active,.ROYAL-pop-bg.active,.notice-modal-bg.active")) return;
     const home = document.getElementById("page-home");
     if(home && !home.classList.contains("active")) return;
     loadBots();

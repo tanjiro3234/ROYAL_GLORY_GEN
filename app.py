@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # ==============================================================================
-#  SHANTO — Master Web System & Core Automation
-#  Brand: SHANTO | Mode: Battle Royale (BR Rank Glory) | Architecture: AIOHTTP Web
+#  ROYAL — Master Web System & Core Automation
+#  Brand: ROYAL | Mode: Battle Royale (BR Rank Glory) | Architecture: AIOHTTP Web
 # ==============================================================================
 
 import asyncio
@@ -51,7 +51,7 @@ from protobuf_decoder.protobuf_decoder import Parser
 
 def _rifat_nick(uid_str):
     sup = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
-    return "SHANTO" + str(uid_str)[-7:].translate(sup)
+    return "ROYAL" + str(uid_str)[-7:].translate(sup)
 
 # === inline protobuf_patch ===
 import sys, types as _types
@@ -2295,9 +2295,9 @@ _mod_guest_generator = _itypes.ModuleType('guest_generator')
 _mod_guest_generator.__file__ = os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), 'guest_generator.py')
 exec(compile('''# -*- coding: utf-8 -*-
 """
-FIRE SHANTO — Non-Active & Fast Guest Account Generator
+FIRE ROYAL — Non-Active & Fast Guest Account Generator
 Integrated from Guest Generator reference for RG Web System.
-Default: 4 accounts, SHANTO prefix, Non-Active mode.
+Default: 4 accounts, ROYAL prefix, Non-Active mode.
 """
 
 import hmac
@@ -2356,8 +2356,8 @@ class Config:
     }
 
     BRAND = "RG"
-    PASSWORD_PREFIX = "SHANTO"
-    NICK_PREFIX = "SHANTO"
+    PASSWORD_PREFIX = "ROYAL"
+    NICK_PREFIX = "ROYAL"
 
 
 # Regional IP pools for authentic MajorLogin registration
@@ -2380,21 +2380,153 @@ REGIONAL_AREAS = {
 }
 
 DEVICES = [
-    ("Asus ASUS_AI2501_B", "Android OS 12 / API-31 (SP1A.210812.016.C2)", "Adreno (TM) 640", "OpenGL ES 3.2"),
-    ("Redmi Note 12 Pro", "Android OS 13 / API-33 (TP1A.220624.014)", "Adreno (TM) 618", "OpenGL ES 3.2"),
-    ("Samsung SM-M135F", "Android OS 13 / API-33 (TP1A.220624.014)", "Mali-G68", "OpenGL ES 3.2"),
-    ("Realme RMX3630", "Android OS 12 / API-31 (SP1A.210812.016)", "Adreno (TM) 610", "OpenGL ES 3.2"),
-    ("Vivo V2149", "Android OS 13 / API-33 (TP1A.220624.014)", "Adreno (TM) 642L", "OpenGL ES 3.2"),
-    ("OnePlus CPH2411", "Android OS 13 / API-33 (TP1A.220624.014)", "Adreno (TM) 730", "OpenGL ES 3.2"),
-    ("Poco M4 Pro 5G", "Android OS 12 / API-31 (SP1A.210812.016)", "Mali-G57 MC2", "OpenGL ES 3.2"),
+    ('Asus ASUS_I005DA', 'Android OS 9 / API-28', 'Adreno (TM) 640', "OpenGL ES 3.2"),
+    ('Asus ASUS_I005DA', 'Android OS 10 / API-29', 'Adreno (TM) 640', "OpenGL ES 3.2"),
+    ('Asus ASUS_I005DA', 'Android OS 11 / API-30', 'Adreno (TM) 640', "OpenGL ES 3.2"),
+    ('Asus ASUS_I005DA', 'Android OS 12 / API-31', 'Adreno (TM) 640', "OpenGL ES 3.2"),
+    ('Asus ASUS_I005DA', 'Android OS 12L / API-32', 'Adreno (TM) 640', "OpenGL ES 3.2"),
+    ('Asus ASUS_I005DA', 'Android OS 13 / API-33', 'Adreno (TM) 640', "OpenGL ES 3.2"),
+    ('Asus ASUS_I005DA', 'Android OS 14 / API-34', 'Adreno (TM) 640', "OpenGL ES 3.2"),
+    ('SM-A525F', 'Android OS 9 / API-28', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('SM-A525F', 'Android OS 10 / API-29', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('SM-A525F', 'Android OS 11 / API-30', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('SM-A525F', 'Android OS 12 / API-31', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('SM-A525F', 'Android OS 12L / API-32', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('SM-A525F', 'Android OS 13 / API-33', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('SM-A525F', 'Android OS 14 / API-34', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('SM-A325M', 'Android OS 9 / API-28', 'Mali-G52', "OpenGL ES 3.2"),
+    ('SM-A325M', 'Android OS 10 / API-29', 'Mali-G52', "OpenGL ES 3.2"),
+    ('SM-A325M', 'Android OS 11 / API-30', 'Mali-G52', "OpenGL ES 3.2"),
+    ('SM-A325M', 'Android OS 12 / API-31', 'Mali-G52', "OpenGL ES 3.2"),
+    ('SM-A325M', 'Android OS 12L / API-32', 'Mali-G52', "OpenGL ES 3.2"),
+    ('SM-A325M', 'Android OS 13 / API-33', 'Mali-G52', "OpenGL ES 3.2"),
+    ('SM-A325M', 'Android OS 14 / API-34', 'Mali-G52', "OpenGL ES 3.2"),
+    ('SM-S918B', 'Android OS 9 / API-28', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('SM-S918B', 'Android OS 10 / API-29', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('SM-S918B', 'Android OS 11 / API-30', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('SM-S918B', 'Android OS 12 / API-31', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('SM-S918B', 'Android OS 12L / API-32', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('SM-S918B', 'Android OS 13 / API-33', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('SM-S918B', 'Android OS 14 / API-34', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Redmi Note 10', 'Android OS 9 / API-28', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('Redmi Note 10', 'Android OS 10 / API-29', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('Redmi Note 10', 'Android OS 11 / API-30', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('Redmi Note 10', 'Android OS 12 / API-31', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('Redmi Note 10', 'Android OS 12L / API-32', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('Redmi Note 10', 'Android OS 13 / API-33', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('Redmi Note 10', 'Android OS 14 / API-34', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('Redmi Note 11', 'Android OS 9 / API-28', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('Redmi Note 11', 'Android OS 10 / API-29', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('Redmi Note 11', 'Android OS 11 / API-30', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('Redmi Note 11', 'Android OS 12 / API-31', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('Redmi Note 11', 'Android OS 12L / API-32', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('Redmi Note 11', 'Android OS 13 / API-33', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('Redmi Note 11', 'Android OS 14 / API-34', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('Poco X3', 'Android OS 9 / API-28', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('Poco X3', 'Android OS 10 / API-29', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('Poco X3', 'Android OS 11 / API-30', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('Poco X3', 'Android OS 12 / API-31', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('Poco X3', 'Android OS 12L / API-32', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('Poco X3', 'Android OS 13 / API-33', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('Poco X3', 'Android OS 14 / API-34', 'Adreno (TM) 618', "OpenGL ES 3.2"),
+    ('Poco M4 Pro', 'Android OS 9 / API-28', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Poco M4 Pro', 'Android OS 10 / API-29', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Poco M4 Pro', 'Android OS 11 / API-30', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Poco M4 Pro', 'Android OS 12 / API-31', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Poco M4 Pro', 'Android OS 12L / API-32', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Poco M4 Pro', 'Android OS 13 / API-33', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Poco M4 Pro', 'Android OS 14 / API-34', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Pixel 6', 'Android OS 9 / API-28', 'Mali-G78', "OpenGL ES 3.2"),
+    ('Pixel 6', 'Android OS 10 / API-29', 'Mali-G78', "OpenGL ES 3.2"),
+    ('Pixel 6', 'Android OS 11 / API-30', 'Mali-G78', "OpenGL ES 3.2"),
+    ('Pixel 6', 'Android OS 12 / API-31', 'Mali-G78', "OpenGL ES 3.2"),
+    ('Pixel 6', 'Android OS 12L / API-32', 'Mali-G78', "OpenGL ES 3.2"),
+    ('Pixel 6', 'Android OS 13 / API-33', 'Mali-G78', "OpenGL ES 3.2"),
+    ('Pixel 6', 'Android OS 14 / API-34', 'Mali-G78', "OpenGL ES 3.2"),
+    ('Pixel 7 Pro', 'Android OS 9 / API-28', 'Mali-G710', "OpenGL ES 3.2"),
+    ('Pixel 7 Pro', 'Android OS 10 / API-29', 'Mali-G710', "OpenGL ES 3.2"),
+    ('Pixel 7 Pro', 'Android OS 11 / API-30', 'Mali-G710', "OpenGL ES 3.2"),
+    ('Pixel 7 Pro', 'Android OS 12 / API-31', 'Mali-G710', "OpenGL ES 3.2"),
+    ('Pixel 7 Pro', 'Android OS 12L / API-32', 'Mali-G710', "OpenGL ES 3.2"),
+    ('Pixel 7 Pro', 'Android OS 13 / API-33', 'Mali-G710', "OpenGL ES 3.2"),
+    ('Pixel 7 Pro', 'Android OS 14 / API-34', 'Mali-G710', "OpenGL ES 3.2"),
+    ('OnePlus 9', 'Android OS 9 / API-28', 'Adreno (TM) 660', "OpenGL ES 3.2"),
+    ('OnePlus 9', 'Android OS 10 / API-29', 'Adreno (TM) 660', "OpenGL ES 3.2"),
+    ('OnePlus 9', 'Android OS 11 / API-30', 'Adreno (TM) 660', "OpenGL ES 3.2"),
+    ('OnePlus 9', 'Android OS 12 / API-31', 'Adreno (TM) 660', "OpenGL ES 3.2"),
+    ('OnePlus 9', 'Android OS 12L / API-32', 'Adreno (TM) 660', "OpenGL ES 3.2"),
+    ('OnePlus 9', 'Android OS 13 / API-33', 'Adreno (TM) 660', "OpenGL ES 3.2"),
+    ('OnePlus 9', 'Android OS 14 / API-34', 'Adreno (TM) 660', "OpenGL ES 3.2"),
+    ('OnePlus 11', 'Android OS 9 / API-28', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('OnePlus 11', 'Android OS 10 / API-29', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('OnePlus 11', 'Android OS 11 / API-30', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('OnePlus 11', 'Android OS 12 / API-31', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('OnePlus 11', 'Android OS 12L / API-32', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('OnePlus 11', 'Android OS 13 / API-33', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('OnePlus 11', 'Android OS 14 / API-34', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Xiaomi 13 Pro', 'Android OS 9 / API-28', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Xiaomi 13 Pro', 'Android OS 10 / API-29', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Xiaomi 13 Pro', 'Android OS 11 / API-30', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Xiaomi 13 Pro', 'Android OS 12 / API-31', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Xiaomi 13 Pro', 'Android OS 12L / API-32', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Xiaomi 13 Pro', 'Android OS 13 / API-33', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Xiaomi 13 Pro', 'Android OS 14 / API-34', 'Adreno (TM) 740', "OpenGL ES 3.2"),
+    ('Infinix X6819', 'Android OS 9 / API-28', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Infinix X6819', 'Android OS 10 / API-29', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Infinix X6819', 'Android OS 11 / API-30', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Infinix X6819', 'Android OS 12 / API-31', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Infinix X6819', 'Android OS 12L / API-32', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Infinix X6819', 'Android OS 13 / API-33', 'Mali-G57', "OpenGL ES 3.2"),
+    ('Infinix X6819', 'Android OS 14 / API-34', 'Mali-G57', "OpenGL ES 3.2"),
+    ('vivo 1906', 'Android OS 9 / API-28', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('vivo 1906', 'Android OS 10 / API-29', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('vivo 1906', 'Android OS 11 / API-30', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('vivo 1906', 'Android OS 12 / API-31', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('vivo 1906', 'Android OS 12L / API-32', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('vivo 1906', 'Android OS 13 / API-33', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('vivo 1906', 'Android OS 14 / API-34', 'Adreno (TM) 610', "OpenGL ES 3.2"),
+    ('OPPO CPH2211', 'Android OS 9 / API-28', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('OPPO CPH2211', 'Android OS 10 / API-29', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('OPPO CPH2211', 'Android OS 11 / API-30', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('OPPO CPH2211', 'Android OS 12 / API-31', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('OPPO CPH2211', 'Android OS 12L / API-32', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('OPPO CPH2211', 'Android OS 13 / API-33', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('OPPO CPH2211', 'Android OS 14 / API-34', 'Adreno (TM) 619', "OpenGL ES 3.2"),
+    ('realme RMX3363', 'Android OS 9 / API-28', 'Adreno (TM) 642', "OpenGL ES 3.2"),
+    ('realme RMX3363', 'Android OS 10 / API-29', 'Adreno (TM) 642', "OpenGL ES 3.2"),
+    ('realme RMX3363', 'Android OS 11 / API-30', 'Adreno (TM) 642', "OpenGL ES 3.2"),
+    ('realme RMX3363', 'Android OS 12 / API-31', 'Adreno (TM) 642', "OpenGL ES 3.2"),
+    ('realme RMX3363', 'Android OS 12L / API-32', 'Adreno (TM) 642', "OpenGL ES 3.2"),
+    ('realme RMX3363', 'Android OS 13 / API-33', 'Adreno (TM) 642', "OpenGL ES 3.2"),
+    ('realme RMX3363', 'Android OS 14 / API-34', 'Adreno (TM) 642', "OpenGL ES 3.2"),
+    ('TECNO KI5', 'Android OS 9 / API-28', 'Mali-G52', "OpenGL ES 3.2"),
+    ('TECNO KI5', 'Android OS 10 / API-29', 'Mali-G52', "OpenGL ES 3.2"),
+    ('TECNO KI5', 'Android OS 11 / API-30', 'Mali-G52', "OpenGL ES 3.2"),
+    ('TECNO KI5', 'Android OS 12 / API-31', 'Mali-G52', "OpenGL ES 3.2"),
+    ('TECNO KI5', 'Android OS 12L / API-32', 'Mali-G52', "OpenGL ES 3.2"),
+    ('TECNO KI5', 'Android OS 13 / API-33', 'Mali-G52', "OpenGL ES 3.2"),
+    ('TECNO KI5', 'Android OS 14 / API-34', 'Mali-G52', "OpenGL ES 3.2"),
 ]
 
 USER_AGENTS = [
-    "GarenaMSDK/4.0.44(Redmi Note 12 Pro;Android 13;bn;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(Samsung SM-M135F;Android 13;bn;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(Realme RMX3630;Android 12;bn;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(Vivo V2149;Android 13;en;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(OnePlus CPH2411;Android 13;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Asus ASUS_I005DA;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(SM-A525F;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(SM-A325M;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(SM-S918B;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Redmi Note 10;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Redmi Note 11;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Poco X3;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Poco M4 Pro;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Pixel 6;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Pixel 7 Pro;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(OnePlus 9;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(OnePlus 11;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Xiaomi 13 Pro;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Infinix X6819;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(vivo 1906;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(OPPO CPH2211;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(realme RMX3363;Android 9;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(TECNO KI5;Android 9;en;BD;app 1.132.21 2019121229;)",
 ]
 
 FIELD_22 = bytes.fromhex(
@@ -2537,11 +2669,10 @@ def _save_device_entry(uid_key: str, device_id: str, client_ip: str, dev_tuple: 
         pass
 
 
-def generate_random_name(prefix: str = "SHANTO") -> str:
-    clean_pfx = (prefix or "SHANTO").strip().rstrip("_")
-    sup = str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")
-    suffix = "".join([str(__import__("random").randint(0,9)) for _ in range(6)]).translate(sup)
-    return f"{clean_pfx}{suffix}"
+def generate_random_name(prefix: str = "ROYAL") -> str:
+    """Return a 12-character ROYAL nickname with four random ASCII characters."""
+    suffix = "".join(random.choices(string.ascii_uppercase + string.digits, k=4))
+    return f"Rᴏʏᴀʟ-{suffix}❺"
 
 
 def generate_password() -> str:
@@ -2947,7 +3078,7 @@ class AccountGenerator:
     def create_one(
         cls,
         region: str = "BD",
-        prefix: str = "SHANTO",
+        prefix: str = "ROYAL",
         session: Optional[requests.Session] = None,
         custom_password: Optional[str] = None,
         output_filename: Optional[str] = None,
@@ -3185,12 +3316,12 @@ class AccountGenerator:
         cls,
         count: int = 4,
         region: str = "BD",
-        prefix: str = "SHANTO",
+        prefix: str = "ROYAL",
         active_mode: bool = True,
         callback=None,
     ) -> List[Dict[str, Any]]:
         """
-        Generate multiple accounts (Default: 4 accounts, SHANTO prefix, Active mode).
+        Generate multiple accounts (Default: 4 accounts, ROYAL prefix, Active mode).
         """
         results: List[Dict[str, Any]] = []
         if callback:
@@ -3221,11 +3352,11 @@ class AccountGenerator:
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("  FIRE SHANTO — GUEST ACCOUNT GENERATOR")
+    print("  FIRE ROYAL — GUEST ACCOUNT GENERATOR")
     print("=" * 60)
     def _print_cb(msg):
         print(f"[*] {msg}")
-    res = AccountGenerator.generate_batch(count=4, region="BD", prefix="SHANTO", callback=_print_cb)
+    res = AccountGenerator.generate_batch(count=4, region="BD", prefix="ROYAL", callback=_print_cb)
     print(f"\\nCompleted! Generated {len(res)} accounts.")
     for r in res:
         print(f"UID: {r['uid']} | Password: {r['password']} | Name: {r['name']}")
@@ -3265,7 +3396,7 @@ os.makedirs(TEMPLATES_DIR, exist_ok=True)
 os.makedirs(ASSETS_DIR, exist_ok=True)
 
 TOKEN_CACHE_TTL = 3600
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "SHANTO91")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "ROYAL91")
 
 # Battle Royale Configuration (Strictly BR Mode)
 BR_MODE_ID = 1
@@ -3330,19 +3461,19 @@ def print_colored(text: str, color: str = Colors.WHITE):
 
 
 def print_success(text: str):
-    print_colored(f"[SHANTO ✓] {text}", Colors.GREEN)
+    print_colored(f"[ROYAL ✓] {text}", Colors.GREEN)
 
 
 def print_error(text: str):
-    print_colored(f"[SHANTO ✗] {text}", Colors.RED)
+    print_colored(f"[ROYAL ✗] {text}", Colors.RED)
 
 
 def print_warning(text: str):
-    print_colored(f"[SHANTO !] {text}", Colors.YELLOW)
+    print_colored(f"[ROYAL !] {text}", Colors.YELLOW)
 
 
 def print_info(text: str):
-    print_colored(f"[SHANTO i] {text}", Colors.CYAN)
+    print_colored(f"[ROYAL i] {text}", Colors.CYAN)
 
 
 # ==================== BOT STATE ====================
@@ -5164,7 +5295,7 @@ async def account_loop_guest(uid: str, password: str, region_override: Optional[
 
 
 # ==================== FOUR-ACCOUNT SQUAD CREATION ====================
-async def create_four_accounts(region: str, clan_id: str, count: int = 4, password_prefix: str = "SHANTO", owner_username: Optional[str] = None, launch_id: Optional[str] = None):
+async def create_four_accounts(region: str, clan_id: str, count: int = 4, password_prefix: str = "ROYAL", owner_username: Optional[str] = None, launch_id: Optional[str] = None):
     bot_state.creating = True
     bot_state.create_progress = []
     bot_state.create_meta = {
@@ -5195,7 +5326,7 @@ async def create_four_accounts(region: str, clan_id: str, count: int = 4, passwo
         bot_state.log(s, "info")
 
     try:
-        _prog(f"🚀 [SHANTO GENERATOR] Initializing Active Guest Generation ({count} bots, Region: {region})...")
+        _prog(f"🚀 [ROYAL GENERATOR] Initializing Active Guest Generation ({count} bots, Region: {region})...")
         bot_state.create_meta["step"] = 2
         bot_state.create_meta["stage_text"] = f"Generating accounts · 0 of {count}"
         loop = asyncio.get_running_loop()
@@ -5206,7 +5337,7 @@ async def create_four_accounts(region: str, clan_id: str, count: int = 4, passwo
             lambda: AccountGenerator.generate_batch(
                 count=count,
                 region=region,
-                prefix="SHANTO",
+                prefix="ROYAL",
                 active_mode=True,
                 callback=_prog
             )
@@ -5366,7 +5497,7 @@ async def serve_admin(request):
 
 
 async def api_ping(request):
-    return aiohttp.web.json_response({"pong": True, "app": "SHANTO", "version": "OB55"})
+    return aiohttp.web.json_response({"pong": True, "app": "ROYAL", "version": "OB55"})
 
 
 async def api_stats(request):
@@ -5474,7 +5605,7 @@ async def api_create_team(request):
         if bot_state.creating:
             return aiohttp.web.json_response({"ok": False, "error": "Creation already in progress"})
         count = max(1, min(4, count))
-        asyncio.create_task(create_four_accounts(region, clan_id, count, "SHANTO"))
+        asyncio.create_task(create_four_accounts(region, clan_id, count, "ROYAL"))
         return aiohttp.web.json_response({"ok": True, "msg": f"Creating {count} RG bots for {region}..."})
     except Exception as e:
         return aiohttp.web.json_response({"ok": False, "error": str(e)})
@@ -5747,7 +5878,7 @@ async def api_start_guild(request):
         "at": time.time()
     })
     save_users(users)
-    asyncio.create_task(create_four_accounts(region, guild_id, count, "SHANTO", owner_username=s["username"], launch_id=launch_id))
+    asyncio.create_task(create_four_accounts(region, guild_id, count, "ROYAL", owner_username=s["username"], launch_id=launch_id))
     return aiohttp.web.json_response({"ok": True, "credits_left": u["credits"]})
 
 
